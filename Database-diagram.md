@@ -1,0 +1,1 @@
+![](https://pp.userapi.com/c845523/v845523025/103dfb/S5Gv1bQB-64.jpg)
