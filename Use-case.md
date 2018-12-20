@@ -21,4 +21,4 @@ UC–3 «Поиск по названию/адресу»
 
 
 ![](https://github.com/moevm/nosql2018-neo4j_routing/blob/master/demo/screenshot.png)
-![](https://github.com/moevm/nosql2018-neo4j_routing/blob/master/demo/routing.git)
+![](https://github.com/moevm/nosql2018-neo4j_routing/blob/master/demo/routing.gif)
